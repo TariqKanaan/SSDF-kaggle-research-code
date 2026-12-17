@@ -1,0 +1,86 @@
+{
+  "selection_file": "/kaggle/working/SSDF-kaggle-research-code/B1V3/B1V3_selection_frozen.json",
+  "selection_sha256": "15af0def3b1f70618fe61bd5ffde4a179dc250ec5d663bc62201b75df37b8ab8",
+  "package_sha256": {
+    "analyze_b1v3.py": "f74b83c1d85ff78e305de929ac8caad49c67b7f565ead93e018002698ad4213a",
+    "analyze_supplement_b1_b10.py": "9dc688c88252f2010521a0df5a80dfc10eef1230a2ba94a7c10c1ee745083698",
+    "analyze_v2.py": "91ed4ae4b210f3e908d2364593d577f947437d7c37d0d66308c6526ff7749820",
+    "config_final.py": "4f84ae2c3468c53eb08190e4506a5526f36638c0245120cf09d6ba9d5a7916a1",
+    "paradigm_a_final.py": "9dcfc1996dc2e4ea8025335c4edce53f408776e8ed4712a0c075448a72d95d86",
+    "plan_seed_count.py": "0a297d0d23c3c48a2cdd182ebe13c7b654ec4951a3c46349fcef037ea3fbbec4",
+    "requirements.txt": "f142438f66d01368c12445257d924a7dae75eb908b42b5c138e8873bbe85d1c9",
+    "run_b1v3_development.py": "bd6a35ba7b5d306556db923e6cd6082a2183425530356526b61c611768cf49fe",
+    "run_b1v3_final.py": "1a625297497b23d1f77f484bbdceafff44c19d67336c099049c894e13401bb06",
+    "run_b1v3_final_cal.py": "939237b3229332ab8b772aae93dede7e5f86430e81bd4869577a137d1b3dbb63",
+    "run_final_experiment.py": "70d15e5caf7d2fd6fc1280622f440d370b77f0e45b69305719a2815f0e508620",
+    "run_supplement_b1_b10.py": "8e1027d215f6f9ad1e30dfdbfc3d7c956bc3a72ecd0097f485746eea27ee4760",
+    "run_xs_study_v2.py": "a9618fe8f06a374c1b20a251964cff191c0766e7b344fc7bdc5e8974a25948dd",
+    "run_xs_study_v2_bankmatched.py": "d4c7a220a2b6cc47fbd765707a490013bdcd36de63a445a92a34144fdb4a8982",
+    "select_b1v3_development.py": "c3a5cb9d26b9c90f09463217bd32629a8322dd24587a4f30cc1036aa0b41cd95",
+    "system_model_final.py": "1112f8142088a339022c2f1329537992c727e0d2b600a10eba4860ecc02078d2",
+    "ttf_cf_final.py": "7ff803ac13e554f00b2202fdf5104f475449ccab39b3bd21fe787806805ad55f",
+    "validate_b1v3.py": "1c38bffd2191af94937ed734babd91e63ed179ea2639d3bbc56d605737e295d2",
+    "validate_supplement.py": "bf7c5bdf5a69dfced173a26f954a0707b0563e72bddd0f102c9f337d879f0f85",
+    "validate_v2.py": "6c4ce974507e70df3f0551a5c9e2578978086b6518c73553a2544f8c0e91c0a5",
+    "xs_config.py": "385297c144a806a02c2ea6b9ca914ce7d1e20df965f4180cc3ff9d268af22016",
+    "xs_experiment_v2.py": "3a195b7882212dfe968ff8e4a694aadb25b27beacdbf820764a19a39cf63c6b3",
+    "xs_filter_final_v1_reference.py": "d32119a015b8c634320126e1f4637636963fa8b5c7d79cfd0cc541234a9399db",
+    "xs_filter_v2.py": "e7be20012ed3117497c8e1c9d8308009e25746192dbf01f7997875c3c80d2165",
+    "xs_scenarios_v1_reference.py": "17c8290365628526936fc6d4b86323dcd1fa9c279dc0e61a7094602f3916485c"
+  },
+  "selected_ph": {
+    "candidate": "ph_d002_t5",
+    "delta": 0.02,
+    "threshold": 5.0,
+    "beta": 0.05,
+    "warmup": 5,
+    "min_block": 5,
+    "development_mean_J_random": 0.4709375,
+    "development_mean_clean_PFA_random": 0.060625,
+    "development_mean_FFRclean_random": 0.0016937500000000002,
+    "guardrail_pass": true,
+    "selection_note": "Selected the highest-development-J PH candidate among candidates passing clean PFA and FFR guardrails."
+  },
+  "selected_fixed_k": {
+    "K": 50,
+    "pipeline": "XS-fixed50",
+    "development_mean_J_random": 0.4629375,
+    "development_mean_clean_PFA_random": 0.059625,
+    "development_mean_FFRclean_random": 0.0021125000000000002,
+    "guardrail_pass": true,
+    "selection_note": "Selected globally from fixed-only development run; tie-break prefers K=20 then smaller K."
+  },
+  "development_seed_range": [
+    64000,
+    64039
+  ],
+  "development_score_calibration_seed_range": [
+    65000,
+    65059
+  ],
+  "development_threshold_calibration_seed_range": [
+    65100,
+    65159
+  ],
+  "final_test_seed_start": 73000,
+  "final_test_seed_count": 96,
+  "score_calibration_seed_start": 72000,
+  "score_calibration_seed_count": 150,
+  "threshold_calibration_seed_start": 72200,
+  "threshold_calibration_seed_count": 150,
+  "rounds": 200,
+  "tau_quantile": 0.95,
+  "sample_size_search_cap_reached": false,
+  "power_cap_override_used": false,
+  "underpowered_test_count_override_used": false,
+  "session_specs": [
+    "fixed:13",
+    "fixed:20",
+    "fixed:30",
+    "fixed:50",
+    "random_balanced:13,20,30,50",
+    "fixed:200"
+  ],
+  "primary_test_session": "random_balanced:13,20,30,50",
+  "status": "completed"
+}

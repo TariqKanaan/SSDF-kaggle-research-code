@@ -1,0 +1,25 @@
+[V2] calibrating score banks (w=0) and clean-H0 thresholds (w=0): SNR=-9, sessions=fixed:13
+[V2] cell 1/12: SNR=-9, rho=0.2, attack=masking, extreme_fraction=0.5, sessions=fixed:13, w=0
+[V2] calibrating score banks (w=0) and clean-H0 thresholds (w=0): SNR=-9, sessions=fixed:20
+[V2] cell 2/12: SNR=-9, rho=0.2, attack=masking, extreme_fraction=0.5, sessions=fixed:20, w=0
+[V2] calibrating score banks (w=0) and clean-H0 thresholds (w=0): SNR=-9, sessions=fixed:30
+[V2] cell 3/12: SNR=-9, rho=0.2, attack=masking, extreme_fraction=0.5, sessions=fixed:30, w=0
+[V2] calibrating score banks (w=0) and clean-H0 thresholds (w=0): SNR=-9, sessions=fixed:50
+[V2] cell 4/12: SNR=-9, rho=0.2, attack=masking, extreme_fraction=0.5, sessions=fixed:50, w=0
+[V2] calibrating score banks (w=0) and clean-H0 thresholds (w=0): SNR=-9, sessions=random_balanced:13,20,30,50
+[V2] cell 5/12: SNR=-9, rho=0.2, attack=masking, extreme_fraction=0.5, sessions=random_balanced:13,20,30,50, w=0
+[V2] calibrating score banks (w=0) and clean-H0 thresholds (w=0): SNR=-9, sessions=fixed:200
+[V2] cell 6/12: SNR=-9, rho=0.2, attack=masking, extreme_fraction=0.5, sessions=fixed:200, w=0
+[V2] calibrating score banks (w=0) and clean-H0 thresholds (w=0): SNR=-6, sessions=fixed:13
+[V2] cell 7/12: SNR=-6, rho=0.2, attack=masking, extreme_fraction=0.5, sessions=fixed:13, w=0
+[V2] calibrating score banks (w=0) and clean-H0 thresholds (w=0): SNR=-6, sessions=fixed:20
+[V2] cell 8/12: SNR=-6, rho=0.2, attack=masking, extreme_fraction=0.5, sessions=fixed:20, w=0
+[V2] calibrating score banks (w=0) and clean-H0 thresholds (w=0): SNR=-6, sessions=fixed:30
+[V2] cell 9/12: SNR=-6, rho=0.2, attack=masking, extreme_fraction=0.5, sessions=fixed:30, w=0
+[V2] calibrating score banks (w=0) and clean-H0 thresholds (w=0): SNR=-6, sessions=fixed:50
+[V2] cell 10/12: SNR=-6, rho=0.2, attack=masking, extreme_fraction=0.5, sessions=fixed:50, w=0
+[V2] calibrating score banks (w=0) and clean-H0 thresholds (w=0): SNR=-6, sessions=random_balanced:13,20,30,50
+[V2] cell 11/12: SNR=-6, rho=0.2, attack=masking, extreme_fraction=0.5, sessions=random_balanced:13,20,30,50, w=0
+[V2] calibrating score banks (w=0) and clean-H0 thresholds (w=0): SNR=-6, sessions=fixed:200
+[V2] cell 12/12: SNR=-6, rho=0.2, attack=masking, extreme_fraction=0.5, sessions=fixed:200, w=0
+V2 run completed. Outputs: /kaggle/working/R2/T1_final

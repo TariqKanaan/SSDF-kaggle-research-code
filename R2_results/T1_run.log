@@ -1,0 +1,7 @@
+B1-V3 frozen final run
+PH config: {'candidate': 'ph_d002_t5', 'delta': 0.02, 'threshold': 5.0, 'beta': 0.05, 'warmup': 5, 'min_block': 5, 'development_mean_J_random': 0.4709375, 'development_mean_clean_PFA_random': 0.060625, 'development_mean_FFRclean_random': 0.0016937500000000002, 'guardrail_pass': True, 'selection_note': 'Selected the highest-development-J PH candidate among candidates passing clean PFA and FFR guardrails.'}
+Development-selected fixed K: 50
+Final test seeds: 96 (recommended from development: 96 )
+Output: /kaggle/working/R2/T1_final
+B1-V3 final simulation completed: /kaggle/working/R2/T1_final
+Run log: /kaggle/working/R2/T1_final_run.log

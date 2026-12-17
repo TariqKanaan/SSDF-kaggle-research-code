@@ -1,0 +1,12 @@
+{
+  "v2_aggregate.csv.gz": "16e92ec6b7f93f8ce0e1edd7d93e2b5b6339ab552fe516136b4a9b8ab6f93b6e",
+  "v2_block_boundaries.csv.gz": "5fb9bcb63eca6beac2ff90b9a9c410f3733a398ad596095b1a04c04397d957a7",
+  "v2_calibration_scores.csv.gz": "7785d9c96e39b9aafe0ba898c027cba07691d2da2b2a1de5ea742623a9214c30",
+  "v2_manifest.json": "30485c5e41c20d70b3294ec7d9706441641b2d3b2fd429a2e43a4b5075647a8d",
+  "v2_oracle_calibration_subsets.csv.gz": "e35f9a7624cefa1dc60ccfbc06b090979c7b708168bd41f4f5221ac220281601",
+  "v2_score_bank_sizes.csv.gz": "c92495d70b55f03a568bb6b5cde18d2ce12e1fa68d4078ef63c86a634153c20a",
+  "v2_seed_ledger.json": "ed9a985db0b1ebdb1471bae29654088a727e8d7c1ecfb0dd966227c98168cd6f",
+  "v2_seed_level.csv.gz": "aac7972fada194dfd7d18763cbf38d53d0063fd2dff15ac8e71733731de798e6",
+  "v2_session_boundaries.csv.gz": "47351211e421907fc2da25ff0a807108aef9a03f51b922def2fb1c90d9ed2a63",
+  "v2_thresholds.csv.gz": "841f3d8069d476cef46ce9af8633846a61be8a4ff38272831afec76f45444c87"
+}
